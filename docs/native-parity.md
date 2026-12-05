@@ -2,7 +2,7 @@
 
 Historical source comparison recorded 2026-10-01 against `TheodorNEngoy/chatgpt-social-mvp`.
 
-Product direction: build native Turnfeed as an independent in-chat product. Retain useful existing behavior and choose further work by its benefit to native users. Legacy Auth0 accounts and historical data are outside the migration scope.
+The 2026-10-01 comparison covered the in-chat prototype. Its migration scope excluded legacy Auth0 accounts and historical data.
 
 ## Source continuity
 

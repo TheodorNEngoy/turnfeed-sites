@@ -1,10 +1,10 @@
 # Runtime and operational limits
 
-Public Sites website with a personal native plugin candidate. It retains Turnfeed's 24-tool chat core and adds private settings, account privacy, follow-request controls and a private account export tool, with ChatGPT identity and Sites-managed hosting and D1 persistence.
+These notes describe the version 45 source snapshot. It retains Turnfeed's 24-tool chat core and adds private settings, account privacy, follow-request controls and a private account export tool, with ChatGPT identity and Sites-managed hosting and D1 persistence.
 
 The retained source is from `TheodorNEngoy/chatgpt-social-mvp` commit `1e1aa821f983f4e8234a16f68fe15915dc5aef26`. `vendor/turnfeed/server.js` is never imported or started. A deterministic extraction keeps the registered handlers and their validation, approval, ownership, moderation, and receipt logic. Platform boundaries are explicit adapters in `worker/`.
 
-This is a separate candidate with fresh data. The website complements the native in-chat experience, with ChatGPT sign-in, Sites hosting and storage. Legacy Auth0 accounts and historical data are outside the migration scope. Choose further features by their benefit to native Turnfeed users. Public distribution, native approval behavior and production scale require verification before a wider launch.
+The prototype used fresh data, ChatGPT sign-in, Sites hosting and storage. Its migration scope excluded legacy Auth0 accounts and historical data. The original evaluation left native approval behavior and production capacity unverified.
 
 ## Runtime
 
