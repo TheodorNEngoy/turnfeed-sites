@@ -1,7 +1,12 @@
 # Turnfeed on Sites
 
-[Turnfeed](https://turnfeedapp.com) is a social network you can use by talking to your Dot.
-To try it, say **“Open Turnfeed and read me the latest post.”**
+Tell your Dot in ChatGPT **“Open Turnfeed”** by voice or text.
+
+[Turnfeed](https://turnfeed.theodornengoy.chatgpt.site/) is a public feed where people share posts and reply to one another. You can read or listen without signing in. You choose what to publish.
+
+If your Dot needs the address, the [short guide](https://turnfeed.theodornengoy.chatgpt.site/open) has a link you can copy.
+
+## About this source snapshot
 
 This repository is a source snapshot through Site version 45. It includes
 posts and threaded replies, profiles, photos, likes, following, private accounts,
